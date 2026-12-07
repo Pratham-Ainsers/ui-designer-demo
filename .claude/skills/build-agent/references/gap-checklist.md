@@ -1,0 +1,10 @@
+- G-01: Every hook states its script language and runtime. A missing language is a gap; the Builder never picks one.
+- G-02: Every command, script and hook the pack runs works on Windows. Bash-only syntax is a gap (`&&` chains in hook commands, `$(...)`, `.sh` scripts, `/dev/null`, `rm -rf`), unless an NFR states that Git Bash is required.
+- G-03: Every body outline step names concrete inputs, outputs and messages. Wording like "handle appropriately" is a gap.
+- G-04: Every AskUserQuestion the pack asks lists its options, plus the 0- and 1-candidate behaviour wherever candidates are listed.
+- G-05: Every external write (git push, PR comments, issue updates) has a gate in §9.
+- G-06: MCP and env configuration name variables (`${VAR}`), never values.
+- G-07: No two sections contradict each other. For example: tools in §8 vs the §9 matrix, paths in §7 vs §16, scope in the frontmatter vs §7.
+- G-08: Every supporting file in §16 has its contents either given exactly or fully specified in §8.
+- G-09: Every scenario test's fixture is either fully described (files, contents, branch names) or explicitly created by the user. A user-created fixture sends the test to the manual list.
+- G-10: Nothing in the blueprint asks the Builder to choose, decide, pick or invent a value.
